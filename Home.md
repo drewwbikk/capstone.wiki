@@ -22,8 +22,8 @@
 
 > :bulb: During design, you are going to pick your top two topic ideas and do some preliminary analysis and decomposition on them to get an idea of the projects overall scope.
 
-* [[Idea 1]]
-* [[Idea 2]]
+* [[Hybrid Cloud Solution for Small to Medium Businesses | Topic-Ideas#hybrid-cloud-solution-for-small-to-medium-businesses]]
+* [[Idea 2 | Topic-Ideas#idea-2]]
 
 ## Design Projects
 
