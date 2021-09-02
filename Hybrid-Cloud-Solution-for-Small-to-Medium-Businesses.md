@@ -8,8 +8,8 @@ I've worked with small and medium size businesses before, and I continue to noti
 
 ## Topic Description
 
-
+I propose to develop and implement a hybrid cloud environment, emulating the required infrastructure resources for a small to medium size business. This includes having an on-premise and cloud-based Domain Controller working redundantly, as well as a redundant on-premise and cloud-based storage solution. 
 
 # Topic Decomposition
 
-pass
+[[Hybrid Cloud Decomposition]]
