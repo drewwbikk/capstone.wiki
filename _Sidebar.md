@@ -1,4 +1,4 @@
-**[[Home]]**
+### [[Home]]
 
 # Implementation (CCC-412)
 
