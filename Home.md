@@ -1,4 +1,22 @@
-# CCC-410 Capstone Design
+## Drew Bikowicz
+
+* [[About]]
+* [LinkedIn](https://www.linkedin.com/in/andrewbikowicz/)
+* [Email](mailto:andrew.bikowicz@mymail.champlain.edu)
+
+
+# Capstone Implementation (CCC-412)
+
+* [[Capstone Design Update]]
+* [[Weekly Reflections]]
+* [[Implementation Project Kanban]]
+* [[Sprint 1]]
+* [[Sprint 2]]
+* [[Sprint 3]]
+* [[Sprint 4]]
+
+
+# Capstone Design (CCC-410)
 
 ## Capstone Topic Ideas
 
