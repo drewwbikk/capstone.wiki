@@ -2,11 +2,21 @@
 
 | | Citation |
 | -- | -- |
-| [1](references#1) | [Neumann, J. C. (2015). The book of GNS3: Build virtual network labs using Cisco, Juniper, and more. No Starch Press](https://ez01.skillport.com/skillportfe/assetSummaryPage.action?assetid=RW$4723:_ss_book:99320#summary/BOOKS/RW$4723:_ss_book:99320). 
-|  | This is a helpful and comprehensive book on the general use of GNS3 |
-| [2](references#2) | [Welsh, C. (2013). GNS3 Network simulation guide. Packt Publishing](https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/detail.action?docID=1441778).
-| |  This text has numerous case studies on building simulated networks |
-| [3](references#3) | GNS3 Security, GNS3 documentation. (n.d.). Retrieved August 28, 2020, from https://mother.github.io/docs/using-gns3/administration/gns3-securityf. 
-| | GNS3 Documentation on security issues and mitigation measures for GNS3 |
-| [4](references#4) | 
-| |
+| [1](references#1) | Amazon. (n.d.). Active Directory Domain Services on AWS. Reference Deployment. https://aws.amazon.com/quickstart/architecture/active-directory-ds/.  
+|  | This is a helpful resource on deploying Active Directory on AWS from Amazon. |
+| [2](references#2) | Azure vs AWS hybrid platform. Cloud Computing Services. (n.d.). https://azure.microsoft.com/en-us/resources/videos/azure-vs-aws-hybrid-platform/. 
+| |  This resource will help in my research deciding which cloud provider to use. |
+| [3](references#3) | Carey, S. (2019, November 6). Which hybrid cloud option is the best? Computerworld. https://www.computerworld.com/article/3428108/the-major-hybrid-cloud-options-compared-aws-outposts-vs-azure-stack-vs-google-anthos.html. 
+| | This resource will help in my research deciding which cloud provider to use. |
+| [4](references#4) | Finn, A. (2016, December 7). Best Practices for Domain Controller VMs in Azure. Petri. https://petri.com/best-practices-domain-controller-vms-azure. 
+| | This resource will help with my configurations of ADDS and the entire structure. |
+| [5](references#5) | Hybrid. Amazon. (n.d.). Retrieved September 12, 2021, from https://aws.amazon.com/hybrid/. 
+| | This is an overview resource which will provide me with more resources through Amazon when deploying the hybrid cloud portion. |
+| [6](references#6) | Microsoft Docs. (n.d.). Deploy AD DS in an Azure Virtual Network - Azure Architecture Center. Azure Architecture Center. https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/identity/adds-extend-domain. 
+| | This resource will help with my configurations of ADDS in Azure. |
+| [7](references#7) | Pros &amp; Cons Of Cloud hosted domain controller. The Spiceworks Community. (2019, July 8). https://community.spiceworks.com/topic/2219969-pros-cons-of-cloud-hosted-domain-controller. 
+| | This is a forum of users who have experience with a hosted Domain Controller, and it will help me make a decision about how to approach this. |
+| [8](references#8) | Tien, P. (2018, June 29). Using a hybrid cloud file system to meet your storage needs. Network World. https://www.networkworld.com/article/3285639/using-a-hybrid-cloud-file-system-to-meet-your-storage-needs.html. 
+| | This resource will help my research of hybrid cloud file services, backup / redundant. |
+| [9](references#9) | VPC, Hybrid Clouds and Architecture Best Practices. CRM Trilogix. (n.d.). https://crmtrilogix.com/Cloud-Blog/Cloud-Models/VPC-Hybrid-Clouds-and-Architecture/147. 
+| | This resource will help me create my hybrid cloud architecture. |
