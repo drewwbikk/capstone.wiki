@@ -1,6 +1,6 @@
-![mindmup](https://user-images.githubusercontent.com/70914096/132736523-dcc2514e-f90c-4def-8ea3-fb701aa852e9.png)
+![mindmup](https://user-images.githubusercontent.com/70914096/133122531-3830a437-3cfa-493f-8c65-abde47f27b3f.png)
 
-[Link to MindMup](https://app.mindmup.com/map/_free/2021/09/b36da770119511ec8e2949cbb5043161)
+[Link to MindMup](https://app.mindmup.com/map/_free/2021/09/57b397f014b011ec9aa03f5e10788733)
 
 ## Notes
 
