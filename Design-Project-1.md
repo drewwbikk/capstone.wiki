@@ -9,7 +9,8 @@ After obtaining both "sides of the story" (the technical and financial), I will 
 ## Objectives
 
 * Project Board
-     * Link to [Design Project 1](https://github.com/drewwbikk/capstone/milestone/1)
+     * Link to [Design Project 1 Milestone](https://github.com/drewwbikk/capstone/milestone/1)
+     * Link to [Capstone Project](https://github.com/drewwbikk/capstone/projects/1)
 * Documentation
      * [AWS]()
           * [ADDS]()
