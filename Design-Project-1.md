@@ -12,7 +12,7 @@ After obtaining both "sides of the story" (the technical and financial), I will 
      * Link to [Design Project 1 Milestone](https://github.com/drewwbikk/capstone/milestone/1)
 * Documentation
      * [General Comparison]()
-     * [Cost Comparison]()
+     * [Cost Comparison](https://github.com/drewwbikk/capstone/wiki/Azure-vs-AWS-Cost)
      * [ADDS on AWS]()
      * [ADDS on Azure]()
      * [Findings and Recommendation]()
