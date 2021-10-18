@@ -8,6 +8,7 @@ After obtaining and evaluating this information, I will make my final recommenda
 
 * Project Board
     * Link to [Design Project 2 Milestone](https://github.com/drewwbikk/capstone/milestone/2)
+    * Link to [Kanban board](https://github.com/drewwbikk/capstone/projects/1#card-71000501)
 * Documentation
     * [[Research file services]]
     * [[Evaluate file services with redundancy]]
