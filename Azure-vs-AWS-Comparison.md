@@ -33,9 +33,3 @@
 
 * Customer service is not transparent, and data is hosted globally. So, if you have data restrictions where it must be stored in a specific country, at that time you need to verify/specify with Microsoft
 * Less flexibility about non-Windows server platforms, when compared to AWS
-
-## Conclusion
-
-For a larger enterprise operation with an expansive infrastructure and dedicated IT team, Microsoft Azure is the hands-down choice with their hybrid cloud services they offer. While it is reported that they have good technical support, Amazon’s AWS is more flexible for the approach outlined in this project. With more expansive Linux options and better networking services, AWS is an overall better choice for the hybrid cloud approach I will be taking in this project: using individual services like EC2, and without employing these company’s services on-premise. 
-
-On top of this, with Amazon’s easy-to-follow documentation, that will be helpful for, not only this implementation, but theoretical future implementations in real small/medium-sized businesses, where the IT team and/or knowledge may be limited. It is invaluable to have thorough documentation for specific issues with deployment or maintenance down the road. 
