@@ -15,3 +15,8 @@ For reserved instances, each provider provides a discount for 1-year and 3-year 
 
 **For 3-year reserved instances** In all categories, AWS and Azure provide a 61-64% discount on the per-hour rate for instances.
 
+## Conclusion
+
+Overall, Microsoft Azure's relevant services are generally less expensive, but only by about less than 10% in most categories, except higher-tier Windows Memory Optimized instances. In this application, however, higher-tier Memory-optimized instances may not be useful, so that large price difference may not matter.
+
+In all other instances, the price difference is insignificant enough that other aspects of the two services should be considered: ease-of-use, feature set, and compatibility with currently-used services/applications.
