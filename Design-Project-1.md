@@ -11,7 +11,7 @@ After obtaining both "sides of the story" (the technical and financial), I will 
 * Project Board
      * Link to [Design Project 1 Milestone](https://github.com/drewwbikk/capstone/milestone/1)
 * Documentation
-     * [General Comparison](https://github.com/drewwbikk/capstone/wiki/Azure-vs-AWS-Comparison)
-     * [Cost Comparison](https://github.com/drewwbikk/capstone/wiki/Azure-vs-AWS-Cost)
-     * [ADDS on AWS vs Azure]()
-     * [Findings and Recommendation](https://github.com/drewwbikk/capstone/wiki/Design-Project-1-Findings)
+     * [[General Comparison | Azure-vs-AWS-Comparison]]
+     * [[Cost Comparison | Azure-vs-AWS-Cost]]
+     * [[ADDS on AWS vs Azure]]
+     * [[Findings and Recommendation | Design-Project-1-Findings]]
