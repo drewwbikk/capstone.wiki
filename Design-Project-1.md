@@ -15,4 +15,4 @@ After obtaining both "sides of the story" (the technical and financial), I will 
      * [Cost Comparison](https://github.com/drewwbikk/capstone/wiki/Azure-vs-AWS-Cost)
      * [ADDS on AWS]()
      * [ADDS on Azure]()
-     * [Findings and Recommendation]()
+     * [Findings and Recommendation](https://github.com/drewwbikk/capstone/wiki/Design-Project-1-Findings)
