@@ -16,4 +16,6 @@ AWS’s Quickstarts, different ADDS configuration options, and extensive documen
 
 ## Overall Conclusion
 
-pass
+After thorough research into the differences between AWS and Azure in the lens of this project, I am recommending and going forward with using AWS in the implementation. While Microsoft’s Azure has a slight edge in pricing, Amazon’s AWS has more features, documentation, and support for open source services. When considering a small to medium sized business, documentation is so important, since the IT team at those businesses may be smaller, less experienced in cloud solutions, or generally less technically savvy. Extensive and thorough documentation can make the difference in a smooth deployment and high availability, even through maintenance periods. 
+
+On top of this, AWS’s ADDS flexibility and Quickstarts are perfect for this use-case. A Quickstart would allow for quick and easy deployment of the service if needed, but AWS’s guides and documentations can be followed for a more granular deployment as well. On top of this, less technically advanced or smaller IT teams can use AWS Managed Microsoft AD for a fully managed, redundant, highly available domain controller, already optimized for small to medium sized businesses. 
