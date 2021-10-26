@@ -12,7 +12,7 @@ In all other instances, the price difference is insignificant enough that other 
 
 ## ADDS Conclusion
 
-pass
+AWS’s Quickstarts, different ADDS configuration options, and extensive documentation make it the easy winner for which provider ADDS is better to be deployed on. While Azure has the advantage of being developed and supported by Microsoft, AWS’s integration is almost, if not as good, as Azure’s. Therefore, AWS’s additional benefits, features, and flexibility outweigh those of Azure. 
 
 ## Overall Conclusion
 
