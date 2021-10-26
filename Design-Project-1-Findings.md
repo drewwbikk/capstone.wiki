@@ -14,7 +14,7 @@ In all other instances, the price difference is insignificant enough that other 
 
 AWS’s Quickstarts, different ADDS configuration options, and extensive documentation make it the easy winner for which provider ADDS is better to be deployed on. While Azure has the advantage of being developed and supported by Microsoft, AWS’s integration is almost, if not as good, as Azure’s. Therefore, AWS’s additional benefits, features, and flexibility outweigh those of Azure. 
 
-## Overall Conclusion
+## Final Recommendation
 
 After thorough research into the differences between AWS and Azure in the lens of this project, I am recommending and going forward with using AWS in the implementation. While Microsoft’s Azure has a slight edge in pricing, Amazon’s AWS has more features, documentation, and support for open source services. When considering a small to medium sized business, documentation is so important, since the IT team at those businesses may be smaller, less experienced in cloud solutions, or generally less technically savvy. Extensive and thorough documentation can make the difference in a smooth deployment and high availability, even through maintenance periods. 
 
