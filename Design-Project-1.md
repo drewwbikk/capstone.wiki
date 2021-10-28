@@ -10,6 +10,7 @@ After obtaining both "sides of the story" (the technical and financial), I will 
 
 * Project Board
      * Link to [Design Project 1 Milestone](https://github.com/drewwbikk/capstone/milestone/1)
+     * Link to [Kanban Board](https://github.com/drewwbikk/capstone/projects/2)
 * Documentation
      * [[General Comparison | Azure-vs-AWS-Comparison]]
      * [[Cost Comparison | Azure-vs-AWS-Cost]]
