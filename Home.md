@@ -21,6 +21,7 @@
 * [[Abstract, Problem, Purpose]]
 * [[Background and History]]
 * [[Implementation Project Plan]]
+* [[Dependencies]]
 
 ## Capstone Topic Ideas
 
