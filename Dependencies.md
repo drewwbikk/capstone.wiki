@@ -1,0 +1,6 @@
+|   | Service Needed   | Cost/Method                                                                                                                                                 |
+|---|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1 | vCenter Machines | Adam will help with provisioning on vcenter01.cyber.local. Little compute/storage is needed for each machine.                                               |
+|   |                  | Will need: router/fw, win server core (adds), win server (ad mgmt), win server core (fileshare), centos (dhcp), win10 x1 or x2 (workstations), centos (web) |
+| 2 | AWS Credits      | Adam will help (if possible) to get credits, using free-tier instances when possible. If credits not possible, I will be covering the costs associated.     |
+|   |                  | Obstacle to consider: I will need access to VPN services, which Vocareum does not allow to use. Will work with Adam on solution.                            |
