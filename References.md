@@ -34,3 +34,8 @@
 |                     	| This resource shows AWS's EC2 pricing.                                                                                                                                                                                            	|
 | [16](references#16) 	| Pricing - virtual machines: Microsoft Azure. Pricing - Virtual Machines \| Microsoft Azure. (n.d.). Retrieved from https://azure.microsoft.com/en-us/pricing/details/virtual-machines/.                                           	|
 |                     	| This resource shows Azure's VM pricing.                                                                                                                                                                                           	|
+| [17](references#17) 	| Enderle, R. (2015, November 6). The ironic history of the hybrid cloud. CIO. Retrieved from https://www.cio.com/article/3002190/the-ironic-history-of-the-hybrid-cloud.html.                                            	|
+|                     	| This resource describes the history of cloud computing.
+|
+| [18](references#18) 	| Foote, K. D. (2017, June 22). A brief history of cloud computing. DATAVERSITY. Retrieved from https://www.dataversity.net/brief-history-cloud-computing/.                                            	|
+|                     	| This resource describes the history of cloud computing.
