@@ -18,7 +18,9 @@
 
 # Capstone Design (CCC-410)
 
-> :bulb: [[Abstract, Problem, Purpose]]
+* [[Abstract, Problem, Purpose]]
+* [[Background and History]]
+* [[Implementation Project Plan]]
 
 ## Capstone Topic Ideas
 
