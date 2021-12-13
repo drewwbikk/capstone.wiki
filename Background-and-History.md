@@ -4,4 +4,6 @@ In 2009, Google launched Google Apps, targeting Microsoft Office, but putting th
 
 Virtualization was the driver of the cloud, where services from the likes of VMWare and Microsoft allowed for single physical servers to host multiple application loads and shift the loads dynamically. Over time, compute and storage resources continue to see cost reductions, which is the main driver of the growth of cloud computing today. 
 
+[[References (17,18) | references#17]]
+
 My project heavily relies on AWS. It will use compute, storage, and networking resources in order to be a functional enterprise hybrid network. There are a lot of resources out there for how to use services in AWS and other providers, and generic migration guides for specific sections of an enterprise network. Thus, my goal is to navigate the sea of disconnected documentation and create a working hybrid-cloud concept network, with documentation of how to replicate it. This will allow others to use the documentation and adapt it to their specific needs and scale. 
