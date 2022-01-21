@@ -9,7 +9,7 @@
 
 * [[Capstone Design Update]]
 * [[Weekly Reflections]]
-* [[Implementation Project Kanban]]
+* [Implementation Project Kanban](https://github.com/drewwbikk/capstone/projects/4)
 * [[Sprint 1]]
 * [[Sprint 2]]
 * [[Sprint 3]]
