@@ -12,7 +12,7 @@ Sprint 1's purpose is to complete the setup of the "on-premise" environment. Thi
 
 ## Discrete Tasks
 
-Link to Project Board for Sprint 1: 
+[Link to Project Board for Sprint 1](https://github.com/drewwbikk/capstone/projects/5)
 
 * Deploy systems on vCenter
 * Setup fw01
