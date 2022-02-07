@@ -12,6 +12,11 @@
 ## Week 3 Reflection
 
 * Summary of accomplishments, tasks worked on, tasks completed
+    * This week, my systems were deployed on vCenter. I configured networking on fw01 and installed ADDS and created my andrew.local forest. I created the ad users (andrew and andrew-adm). I also set up wks01 and configured initial networking (will use DHCP in the future) to use the web configuration in pfSense. 
 * Issues encountered and how you addressed them
+    * One issue encountered this week was that I did not have a WAN gateway address. I emailed Joe Eastman after my update meeting and he provided me with the IP I needed to get internet connectivity in my network.
+    * Another issue I encountered was when I was creating my AD Forest. ad01 kept reporting CPU usage thresholds and would become unresponsive. I didn't have a snapshot of ad01, so I thought I would have to get a new ad01 deployed. But, after two hard resets, ad01 successfully booted up with the forest successfully installed.
 * Skills acquired or strengthened and lessons learned
+    * I learned that I should have taken a snapshot of my ad01 machine before attempting my ADDS and Forest installation, just in case it went wrong. I will now be utilizing snapshots more often in the future of this project. 
 * Thoughts/ideas that may impact the next week of work on your Capstone
+    * I will be taking "base" snapshots this upcoming week of all of my crucial infrastructure so that if there is a critical error in the coming weeks, I will have somewhere to revert to and won't have to start from scratch, and I won't have to reach out to Joe or Adam to get a system re-deployed. 
