@@ -1,8 +1,52 @@
+## Configure ad01
+
+Configure manual networking using Powershell and `sconfig` (IP: 10.0.0.5, Gateway 10.0.0.2, DNS 10.0.0.2 (for now))
+
+Run through all available Windows updates (in sconfig as well). 
+
+### Configure ADDS on ad01
+
+In this environment, ad01 is running Windows Server Core. This means that there is no GUI. While it may seem much more difficult without a GUI, PowerShell commands and command-lets are intuitive and it is easy to start configuring through PowerShell commands. 
+* Configure Network Services using `sconfig` command
+* Add ADDS (Active Directory Domain Services) role to ad01
+```powershell
+Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+```
+* Install the Forest
+```powershell
+Install-ADDSForest -DomainName yourname.local
+```
+
+### Add Initial Users to Domain
+
+You will want to add two users: `yourname` and `yourname-adm`. `yourname` will be the account you use normally on the domain, while `yourname-adm` will be the account that is a Domain Admin, and you will use that account's credentials when it is necessary to perform tasks that need administrator permissions. **Do not use your -adm account when you don't need to.** While staying logged on to your -adm account unnecessarily can be a security risk depending on how your environment is setup, the bigger risk is making accidental changes to the domain that either cannot be reversed, or will take an exorbitant amount of time to fix. The simple separation of your administrator privileges can help prevent issues like these.
+
+* Create the User
+```powershell
+# Create the accounts
+New-ADUser yourname
+New-ADUser yourname-adm
+
+# Set the passwords for the accounts
+Set-ADAccountPassword -Identity yourname
+Set-ADAccountPassword -Identity yourname-adm
+
+# Enable the accounts (Note: You can only do this after setting the password)
+Enable-ADAccount yourname
+Enable-ADAccount yourname-adm
+
+# Add the -adm account to the Domain Admins group
+Add-ADGroupMember -Identity "Domain Admins" - Members yourname-adm
+```
+
+
 ## Configure mgmt01
 
 Configure manual networking using Powershell and `sconfig` (IP: 10.0.0.10, Gateway 10.0.0.2, DNS 10.0.0.5)
 
 Run through all available windows updates. 
+
+### Joining and managing the domain
 
 Using `sconfig` again, join the domain and restart. Log in as the named domain admin. 
 
