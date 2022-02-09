@@ -87,3 +87,15 @@ Now, it's time to join wks01 to the domain. Do this through the Control Panel ->
 After restarting, you should be able to log in as your named domain user.
 
 ![complete domain join wks01](https://user-images.githubusercontent.com/70914096/153124679-f2e2a4fc-a0ae-4f55-a8d1-696acdc6823d.png)
+
+## Configure fs01
+
+Configure manual networking using Powershell and `sconfig` (IP: 10.0.0.20, Gateway 10.0.0.2, DNS 10.0.0.5)
+
+Run through all available Windows updates (in sconfig as well). 
+
+Using `sconfig` again, join the domain, set the hostname, and restart. Be sure you can log into fs01 with a named domain account.
+
+Now, the rest will be done on mgmt01. Add fs01 as a managed server, just like how you did for ad01.
+
+![fs01 server on mgmt01](https://user-images.githubusercontent.com/70914096/153128468-a83c0a56-2c57-460a-bb6e-e13281046e3e.png)
