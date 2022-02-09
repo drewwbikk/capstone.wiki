@@ -99,3 +99,59 @@ Using `sconfig` again, join the domain, set the hostname, and restart. Be sure y
 Now, the rest will be done on mgmt01. Add fs01 as a managed server, just like how you did for ad01.
 
 ![fs01 server on mgmt01](https://user-images.githubusercontent.com/70914096/153128468-a83c0a56-2c57-460a-bb6e-e13281046e3e.png)
+
+### Install File Services
+
+[Source](https://docs.microsoft.com/en-us/windows-server/networking/branchcache/deploy/install-a-new-file-server-as-a-content-server)
+
+Manage -> Add Roles and Features -> fs01
+
+Under Roles -> File and Storage Services -> File and iSCSI Services, select File Server and BranchCache for Network Files.
+
+Be sure to install the management tools as well.
+
+Then, under File and Storage Services, select Shares, right-click and select New share.
+
+Select an SMB Share - Quick
+
+Location is fs01-andrew, and create a folder in the C drive called `default_share`. Set the share name to what you wish (for this, it will be File Server).
+
+Add desired permissions for Domain Admins, Domain Users, or any specific Organizational Units you may have. Create the share. 
+
+You should now be able to navigate to the share in File Explorer:
+
+![file share](https://user-images.githubusercontent.com/70914096/153131869-dc263fd4-b8df-48a6-a707-0f8ed14f41ce.png)
+
+### Mounting the file share using AD
+
+[Source](https://activedirectorypro.com/map-network-drives-with-group-policy/)
+
+Under Active Directory Users and Computers, create a new Security Group called File Server Users, and add your named users to it.
+
+Ensure the group policy management feature is installed on mgmt01.
+
+Using Group Policy Management, create a new GPO in the domain called Users - Mapped Drives. 
+
+Right-click the GPO and edit it.
+
+Navigate to User Configuration -> Preferences -> Windows Settings -> Drive Maps
+
+Right-click Drive Maps and select New Mapped Drive.
+
+Then, input the location of the file share and select a drive letter to use.
+
+![properties](https://user-images.githubusercontent.com/70914096/153133933-0ee4eeeb-c47a-48c0-b18b-bb37abd37619.png)
+
+Select Run in logged on user's security context.
+
+Select Item-level targeting, and click the Targeting button.
+
+Select New Item, and select the Security Group called File Server Users. 
+
+![targeting](https://user-images.githubusercontent.com/70914096/153133870-5f5e903d-f3f2-4fdf-82f4-7ccd1f676821.png)
+
+Then, click Ok and Ok again to close the New Mapped Drive Properties. On wks01, run `gpupdate /force` (or restart the computer), and log out and log back in. The mapped drive should be there.
+
+![mapped drive](https://user-images.githubusercontent.com/70914096/153138410-a64fe000-b0b9-44a0-b8a2-5597f48ef30f.png)
+
+![fs on mapped drive](https://user-images.githubusercontent.com/70914096/153138459-309e294e-184a-4952-9d21-ff84c4d6a618.png)
