@@ -1,3 +1,19 @@
+## Configure fw01
+
+Configuring pfsense starts on fw01's command line.
+* Assign WAN & LAN ports
+* Assign WAN & LAN IP addresses
+   * Be sure to also assign WAN gateway IP address
+   * LAN IP: 10.0.0.2/24
+
+![fw01 setup](https://user-images.githubusercontent.com/70914096/153138720-5654c984-d079-41ae-bfed-19a746b9a596.png)
+
+Configuration can then move to the GUI-Based web interface.
+* Default credentials are admin/pfsense
+* Reset the admin password
+* Set the system hostname
+* Set primary DNS (8.8.8.8 is Google's DNS and a good choice)
+
 ## Configure ad01
 
 Configure manual networking using Powershell and `sconfig` (IP: 10.0.0.5, Gateway 10.0.0.2, DNS 10.0.0.2 (for now))
@@ -76,11 +92,11 @@ Open up the DHCP manager, and create a new DHCP scope, with IPs in the range of 
 
 ![dhcp scope](https://user-images.githubusercontent.com/70914096/153123769-0a2fab9c-569a-41d6-85b8-36f51e0c134c.png)
 
-Test that this works by having wks01 get an IP using DHCP. 
+## Configure wks01
+
+If you're using wks01 to configure pfSense on the GUI, set a static IP for now. Otherwise, DHCP will already be setup and it should grab an IP address. 
 
 ![dhcp working on wks01](https://user-images.githubusercontent.com/70914096/153123900-acbe5d9a-67ed-4275-92cd-a76dfd291614.png)
-
-## Join wks01 to Domain
 
 Now, it's time to join wks01 to the domain. Do this through the Control Panel -> System and Security -> System -> Change Settings. Change the hostname and join the machine to the domain. It will prompt a restart. 
 
@@ -88,6 +104,29 @@ After restarting, you should be able to log in as your named domain user.
 
 ![complete domain join wks01](https://user-images.githubusercontent.com/70914096/153124679-f2e2a4fc-a0ae-4f55-a8d1-696acdc6823d.png)
 
+## Configure web01
+
+Use the following commands to configure the network adapter:
+
+```
+nmcli con mod ens192 ipv4.address 10.0.0.15/24
+nmcli con mod ens192 ipv4.gateway 10.0.0.2
+nmcli con mod ens192 ipv4.dns 10.0.0.5
+nmcli con mod ens192 ipv4.method manual
+```
+
+Use the following commands to setup a basic apache web server:
+
+```
+yum -y install httpd
+nano /var/www/html/index.html #Create index page
+nano /etc/httpd/conf.d/welcome.conf #Comment out every line in the file
+systemctl start httpd
+firewall-cmd --add-port=80/tcp --permanent
+firewall-cmd --reload
+```
+
+You should now be able to browse to web01's IP (or hostname) with port 80. 
 ## Configure fs01
 
 Configure manual networking using Powershell and `sconfig` (IP: 10.0.0.20, Gateway 10.0.0.2, DNS 10.0.0.5)
