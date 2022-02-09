@@ -23,3 +23,7 @@ Sprint 1's purpose is to complete the setup of the "on-premise" environment. Thi
 * Setup fs01 
 * Mount fs01 on windows workstations through group policy
 * Setup web01 with basic apache server available from outside internet
+
+## Documentation
+
+[[Sprint 1 Documentation]]
