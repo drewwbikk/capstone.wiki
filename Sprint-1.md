@@ -27,3 +27,7 @@ Sprint 1's purpose is to complete the setup of the "on-premise" environment. Thi
 ## Documentation
 
 [[Sprint 1 Documentation]]
+
+## Outcomes
+
+All initial goals of this Sprint were met. The servers were deployed, networking was setup, the domain forest was created and includes named users (with and without administrator privileges), computers, and (security) groups. ad01 has the ADDS role and DHCP role. DHCP was setup through Active Directory instead of through a separate CentOS machine because it simplified the on-premise network, and the idea is to have centralized control in the on-premise network. mgmt01 manages the servers on the domain, including ad01 and fs01. fs01 hosts a simple file share, which will serve the purpose of holding files to be backed up in AWS. The file share is then mounted using a GPO for all users. web01 is a CentOS 7 machine that hosts a very simple web server. This serves the purpose of having a hosted web server on premise, and this will be moved or potentially duplicated (for redundancy) onto AWS. fw01 uses pfSense for its routing and firewall. 
