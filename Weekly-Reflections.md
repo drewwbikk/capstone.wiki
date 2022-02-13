@@ -1,4 +1,5 @@
-## Week 2 Reflection
+## Week 2 Reflection 
+### (Beginning of Sprint 1)
 
 * Summary of accomplishments, tasks worked on, tasks completed
     * This week was not the most involved week for me. My partner had surgery this past week and required around the clock care for the first week post-op. Therefore, I designed my Sprint 1 to allow me to have a week where I could spend less time. I coordinated with Adam about getting my vCenter environment set up, and finalized which systems I'll need to complete the sprint. Following that, I compiled and edited documentation together I have previously written that will guide me through the initial system setup, so I'll be ready to push forward in Week 2 when my environment is ready, and be able to work efficiently so all of my tasks are completed by the end of the Sprint. 
@@ -20,3 +21,15 @@
     * I learned that I should have taken a snapshot of my ad01 machine before attempting my ADDS and Forest installation, just in case it went wrong. I will now be utilizing snapshots more often in the future of this project. 
 * Thoughts/ideas that may impact the next week of work on your Capstone
     * I will be taking "base" snapshots this upcoming week of all of my crucial infrastructure so that if there is a critical error in the coming weeks, I will have somewhere to revert to and won't have to start from scratch, and I won't have to reach out to Joe or Adam to get a system re-deployed. 
+
+## Week 4 Reflection 
+### (End of Sprint 1)
+
+* Summary of accomplishments, tasks worked on, tasks completed
+    * This week, I configured all domain services (DNS, DHCP, File Services). I finalized wks01's networking to use DHCP, and ensured that DHCP and DNS worked on all machines. I configured web01 as a simple web server, and ensured that it could be accessed by hostname internally. I set up fs01 (using mgmt01) to host a simple file share, and then created a GPO to automatically mount the share as a network drive for all users in the domain. 
+* Issues encountered and how you addressed them
+    * One issue I encountered this week was with mounting my file share. I could not get it to actually show up, even though I checked and the GPO was being executed. I went through about an hour of troubleshooting, and then finally realized that I was pointing to the network location incorrectly. The actual folder name is default_share, and the share name is File Server. I was trying to point to the share through the network using the actual folder name, when I needed to be using the share name. It was a simple fix, but while encountered, I learned a lot about how to diagnose GPOs and how mounted network drives work as well.
+* Skills acquired or strengthened and lessons learned
+    * While dealing with the issue above, I learned how to diagnose GPOs, and ensure they were executed successfully, or, if not, view the error(s) that occurred. On top of this, I also learned about the different options and setting when mounting a drive, and what they all mean/do. 
+* Thoughts/ideas that may impact the next week of work on your Capstone
+    * Next week, I'll be starting Sprint 2, which is all work in AWS. I'll be using my own account and getting reimbursement through Champlain. This is so that I can use a VPN to connect my AWS network with my on-premise network. The education accounts (through Vocareum), have limitations on VPNs; therefore, I cannot use those with the education credits provided. However, I will still be using free-tier where possible, and minimizing costs, since actual computational and storage load will be minimal for the demonstration. 
