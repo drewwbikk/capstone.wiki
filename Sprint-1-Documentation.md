@@ -141,7 +141,7 @@ Now, the rest will be done on mgmt01. Add fs01 as a managed server, just like ho
 
 ### Install File Services
 
-[Source](https://docs.microsoft.com/en-us/windows-server/networking/branchcache/deploy/install-a-new-file-server-as-a-content-server)
+[Source](https://github.com/drewwbikk/capstone/wiki/references#19)
 
 Manage -> Add Roles and Features -> fs01
 
@@ -163,7 +163,7 @@ You should now be able to navigate to the share in File Explorer:
 
 ### Mounting the file share using AD
 
-[Source](https://activedirectorypro.com/map-network-drives-with-group-policy/)
+[Source](https://github.com/drewwbikk/capstone/wiki/references#20)
 
 Under Active Directory Users and Computers, create a new Security Group called File Server Users, and add your named users to it.
 
