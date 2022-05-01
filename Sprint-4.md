@@ -1,6 +1,6 @@
 ## Deliverable Statement
 
-Sprint 4's objective is to explore the different potential solutions for file services and then deploy the most successful one or two in the environment. This will include exploring AWS Backu and FSx for Windows File Server.
+Sprint 4's objective is to explore the different potential solutions for file services and then deploy the most successful one or two in the environment. This will include exploring AWS Backup and FSx for Windows File Server.
 ## Objectives
 
 * Explore FSx for Windows File Server
