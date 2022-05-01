@@ -53,5 +53,5 @@ Optionally, expand the Access section, and come up with a custom DNS name you wa
 
 ![image](https://user-images.githubusercontent.com/70914096/166135518-06761286-1f01-412e-a442-207a9d1c6d45.png)
 
-Click Next and then Create file system. This may take several minutes.
+Click Next and then Create file system. This will take several minutes.
 
