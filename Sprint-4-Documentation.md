@@ -87,3 +87,7 @@ Once setup is completed, you should be able to access the new file server `\\fsx
 
 ![image](https://user-images.githubusercontent.com/70914096/166161355-c747cc12-de97-42b1-8b72-2b3ae3de149f.png)
 
+You can add this share as a new mapped drive (I chose X) to the GPO for mounted file shares from Sprint 1. See instructions [here](
+https://github.com/drewwbikk/capstone/wiki/Sprint-1-Documentation#mounting-the-file-share-using-ad).
+
+![image](https://user-images.githubusercontent.com/70914096/166161773-4bd030f6-cf8a-4fb5-8fd2-48b3b4fdb0f9.png)
