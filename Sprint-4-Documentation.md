@@ -176,8 +176,8 @@ It will take several minutes (and up to several hours) to restore a backup. Be m
 
 When complete, the restore job will look like this:
 
-IMAGE
+![image](https://user-images.githubusercontent.com/70914096/166164939-6147030e-4aa7-4842-962a-0a7e487f2090.png)
 
-You should be able to access your restored resource like you do normally:
+A backup restore creates a new resource, so if you restore an instance, make sure you change any DNS settings associated with the resource as AWS handles DHCP and will not assign the same IP address as the last version of the instance. Other than that, you should be able to access your resource normally.
 
-IMAGE
+![image](https://user-images.githubusercontent.com/70914096/166165099-39998fac-131d-4718-a26f-ae7eb77b5b61.png)
