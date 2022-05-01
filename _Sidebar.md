@@ -1,8 +1,8 @@
 ### [[Home]]
 
-# **[[Capstone Topic | Hybrid-Cloud-Solution-for-Small-to-Medium-Businesses]]**
+### **[[Capstone Topic | Hybrid-Cloud-Solution-for-Small-to-Medium-Businesses]]**
 
-# [[Documentation]]
+### [[Documentation]]
 
 # Implementation (CCC-412)
 
