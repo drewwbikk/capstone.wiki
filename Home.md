@@ -1,13 +1,11 @@
 ## Drew Bikowicz
 
-* [[About]]
 * [LinkedIn](https://www.linkedin.com/in/andrewbikowicz/)
 * [Email](mailto:andrew.bikowicz@mymail.champlain.edu)
 
 
 # Capstone Implementation (CCC-412)
 
-* [[Capstone Design Update]]
 * [[Weekly Reflections]]
 * [Implementation Project Kanban](https://github.com/drewwbikk/capstone/projects/4)
 * [[Sprint 1]]
