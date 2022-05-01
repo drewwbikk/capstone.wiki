@@ -19,6 +19,9 @@ Sprint 4's objective is to explore the different potential solutions for file se
     * Create FSx share
     * Mount share using GPO
 * Explore AWS Backup
+    * Create on-demand backup
+    * Create scheduled backups (backup plan)
+    * Restore backup
 
 ## Documentation
 
