@@ -91,3 +91,93 @@ You can add this share as a new mapped drive (I chose X) to the GPO for mounted 
 https://github.com/drewwbikk/capstone/wiki/Sprint-1-Documentation#mounting-the-file-share-using-ad).
 
 ![image](https://user-images.githubusercontent.com/70914096/166161773-4bd030f6-cf8a-4fb5-8fd2-48b3b4fdb0f9.png)
+
+# Explore AWS Backup
+
+## On-Demand backup
+
+Open the AWS Backup console, and on the side panel, select Protected resources. Then, Create on-demand backup.
+
+Select FSx as the Resource type, and then select the filesystem created in Sprint 3. Use the following settings:
+
+![image](https://user-images.githubusercontent.com/70914096/166163518-59cc18a3-ed25-477a-aeb8-aa908c878322.png)
+
+Then, Create on-demand backup. You should be redirected to the Jobs section of the AWS Backup console and have a banner message similar to the following:
+
+![image](https://user-images.githubusercontent.com/70914096/166163568-afb1a50b-07ec-45f4-a4af-f96ac0ce778a.png)
+
+The backup will take several minutes, depending on the size of the filesystem. In the meantime, let's try an on-demand backup for our ad02 EC2 instance.
+
+Create another on-demand backup in the Protected Resources panel.
+
+When completed, the backup will look similar to the following:
+
+![image](https://user-images.githubusercontent.com/70914096/166163670-af6c38cf-8c60-429a-8795-120f2d842bac.png)
+
+Then, select EC2 as the Resource type, and select the instance ID of your ad02. Use the following settings:
+
+![image](https://user-images.githubusercontent.com/70914096/166163616-1c08d95b-3e7c-4e39-8343-09523328b5b3.png)
+
+Then, Create on-demand backup. This backup will take several minutes as well.
+
+When completed, the backup will look similar to the following:
+
+![image](https://user-images.githubusercontent.com/70914096/166163769-e818037b-79ae-42b9-affc-247bcee05496.png)
+
+## Scheduled backup
+
+In the AWS Backup console, select Backup plans from the side-panel. Then, Create Backup plan.
+
+You can either start with a template or build a new plan. Because the template with the most frequent backups is only daily, we'll build a new plan so that we can see a backup or two much quicker. 
+
+Name the plan (I chose my-backup-plan). 
+
+Then, create a backup rule for hourly backups like the screenshot below:
+
+![image](https://user-images.githubusercontent.com/70914096/166163896-38dea226-2afb-4fde-8fe3-3cab4e0e8f41.png)
+
+Then, select Create plan. Now, you must assign any resources you want backed up using this plan. From the page you were redirected to, select Assign resources.
+
+![image](https://user-images.githubusercontent.com/70914096/166163933-24611bb4-fe8f-49df-a003-92dcd0e336fc.png)
+
+Pick a name (I chose my-resource-assignment), and then you can choose to include all resource types (which will backup everything in your AWS account), or to include specific resource types. Select this option to fine tune what you want backed up.
+
+Then, select EC2 and FSx for resource types. 
+
+You can then choose all resources for each of those types, or pick only specific resources. For this assignment, I'm selecting only the fsx fileserver and the EC2 vpn02 instance. 
+
+![image](https://user-images.githubusercontent.com/70914096/166164017-ac30d783-9063-49f5-8208-57cbab6a5d58.png)
+
+Then, click Assign resources. You should see your resource assignment now populated in the backup plan.
+
+![image](https://user-images.githubusercontent.com/70914096/166164045-6b9c2e32-7eb7-4b85-90ee-e7cb63074619.png)
+
+These backups will now automatically start every hour. Once a backup has been taken, they will populate in the Default backup vault (unless you chose to create or assign a different vault).
+
+## Restore a backup
+
+On the AWS Backup console, select Protected resources, and then select the resource ID that you want to restore. For this example, I am choosing the EC2 resource wks02.
+
+Then, choose which backup you'd like to restore to, and click restore. 
+
+![image](https://user-images.githubusercontent.com/70914096/166164188-5e24c44d-e28f-4d32-9f96-bf4c6f92c78b.png)
+
+You will have to specify the restore parameters, which will be different for each resource type. For FSx, you'll have to specify the network settings and your AD configuration. For EC2, you'll need to specify network settings. 
+
+For Restore Role, choose the Default Role.
+
+Then, click Restore backup.
+
+Now, in the Jobs panel, a Restore jobs section appears. The restore job should look similar to the following:
+
+![image](https://user-images.githubusercontent.com/70914096/166164746-908b5ebf-5825-4cff-980d-053711a76cfb.png)
+
+It will take several minutes (and up to several hours) to restore a backup. Be mindful of what time you're choosing to stare backup restorations.
+
+When complete, the restore job will look like this:
+
+IMAGE
+
+You should be able to access your restored resource like you do normally:
+
+IMAGE
