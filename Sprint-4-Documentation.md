@@ -33,6 +33,36 @@ Then, add the following permission (this can be found under Creation/deletion of
 
 Then, finish the wizard.
 
+### Create new subnet (optional)
+
+Navigate to the AWS VPC console and create a new subnet; call it fsx-subnet. Use tge CIDR block 192.168.1.0/24.
+
+Select an availability zone that is compatible with FSx (us-east-1a and us-east-1b both work).
+
+![image](https://user-images.githubusercontent.com/70914096/166160904-9fd28b61-254a-4753-b23a-036515b29618.png)
+
+Next, we'll have to update the VPN settings to include this subnet. On ad02, navigate to the OpenVPN Access Server Admin UI (https://vpn02-yourname:943/admin). Then, add 192.168.1.0/24 as a private subnet accessible to VPN clients.
+
+![image](https://user-images.githubusercontent.com/70914096/166135469-0ef3cced-9eb6-4f8f-8b64-c60798d7daf4.png)
+
+Save your settings and reload the server. Then, restart the client machine on premise. 
+
+On premise, navigate to fw01's UI config. Add a static route for the 192.168.1.0/24 subnet to go through the VPN gateway. 
+
+![image](https://user-images.githubusercontent.com/70914096/166160986-de66a12a-2267-413a-b770-ddb5e0072a36.png)
+
+Next, you'll need to create a subnet in AD Sites and Services for the new subnet. Associate it with the AWS site. 
+
+![image](https://user-images.githubusercontent.com/70914096/166161027-1f53dc31-d6d5-4ab0-8153-fe93dd4a1b49.png)
+
+Finally, create a reverse lookup zone for the new subnet. Be sure this is replicated across both domain controllers before moving forward with creating the FSx server.
+
+![image](https://user-images.githubusercontent.com/70914096/166161063-689cbcfb-8f52-45b4-b23a-b2235c9c3ff1.png)
+
+### Validate AD Config
+
+To ensure that you are meeting all requirements, follow the guide [here](https://docs.aws.amazon.com/fsx/latest/WindowsGuide/validate-ad-config.html#test-ad-network-config). You should see a successful test result at the end. 
+
 ### Setup
 
 Visit AWS's [page for FSx](https://aws.amazon.com/fsx/windows/) and click Get Started. It will bring you to the console. Then, click Create file system.
@@ -41,9 +71,7 @@ You'll want to choose FSx for Windows File Server. For the purposes of this proj
 
 ![image](https://user-images.githubusercontent.com/70914096/166135457-6369aaa2-df1a-42ad-abc0-c5b0ac17c6d2.png)
 
-If your subnet in AWS is in a compatible availability zone, then select that VPC and subnet. Otherwise, create a new subnet inside your VPC using a compatible availability zone (us-east-1a and us-east-1b are both compatible). If you do this, use a 192.168.1.0/24 CIDR block. You'll also have to update the OpenVPN Access Server settings to allow access to this new subnet from the 10.0.0.0/24 client. If you need to do this, you will need to edit the VPN settings BEFORE moving forward, as the subnet will need to be accessible for the domain join. 
-
-![image](https://user-images.githubusercontent.com/70914096/166135469-0ef3cced-9eb6-4f8f-8b64-c60798d7daf4.png)
+If your subnet in AWS is in a compatible availability zone, then select that VPC and subnet. Otherwise, create a new subnet inside your VPC using a compatible availability zone (us-east-1a and us-east-1b are both compatible). See steps for doing that [here](#create-new-subnet).
 
 Input all of your domain information, using the service account and OU created earlier. 
 
@@ -54,4 +82,8 @@ Optionally, expand the Access section, and come up with a custom DNS name you wa
 ![image](https://user-images.githubusercontent.com/70914096/166135518-06761286-1f01-412e-a442-207a9d1c6d45.png)
 
 Click Next and then Create file system. This will take several minutes.
+
+Once setup is completed, you should be able to access the new file server `\\fsx-dns-name.yourname.local`. It should have a default share of `share`.
+
+![image](https://user-images.githubusercontent.com/70914096/166161355-c747cc12-de97-42b1-8b72-2b3ae3de149f.png)
 
