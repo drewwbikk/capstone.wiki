@@ -1,14 +1,22 @@
+# Hybrid-cloud for small businesses
+
+This capstone project is the deployment of a proof of concept hybrid-cloud environment for a small business with a documentation guide on how to do it. This includes an on premise network, a virtual network in Amazon Web Services (AWS), and features redundancies for services such as Active Directory Domain Services and DNS, file services and file shares, and cloud-based backups.
+
+I've worked with small businesses before, and I continue to notice the same issue: there is no redundancy. From a small firm with less than 15 employees to a larger company with a couple hundred, flexibility in their network solution is underwhelming. If their main infrastructure on premise goes down, even though internet connectivity may still work, the entire company is stopped in its tracks. The absence of redundancy completely stops all productivity for the business, and that issue is what this capstone project aims to help mitigate, through its proof of concept deployment and detailed documentation guide for implementation.
+
+* [Implementation Documentation](documentation)
+* [Network Diagram](network-map)
+
+
 ## Drew Bikowicz
 
 * [LinkedIn](https://www.linkedin.com/in/andrewbikowicz/)
 * [Email](mailto:andrew.bikowicz@mymail.champlain.edu)
 
-
 # Capstone Implementation (CCC-412)
 
 * [[Weekly Reflections]]
 * [Implementation Project Kanban](https://github.com/drewwbikk/capstone/projects/4)
-* [[Network Map]]
 * [[Sprint 1]]
 * [[Sprint 2]]
 * [[Sprint 3]]
