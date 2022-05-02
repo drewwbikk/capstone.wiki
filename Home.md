@@ -40,7 +40,10 @@ I've worked with small businesses before, and I continue to notice the same issu
 * [[Design Project 2]]
 * [[References]]
 
-[comment]: <> (### Capstone Documentation Resources)
-[comment]: <> (* [Github Markdown Reference](https://docs.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax))
-[comment]: <> (* [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet))
-[comment]: <> (* [:guitar: Emoji Cheat Sheet](https://www.webfx.com/tools/emoji-cheat-sheet/))
+<!---
+### Capstone Documentation Resources
+
+* [Github Markdown Reference](https://docs.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax)
+* [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+* [:guitar: Emoji Cheat Sheet](https://www.webfx.com/tools/emoji-cheat-sheet/)
+--->
