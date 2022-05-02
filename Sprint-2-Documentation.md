@@ -33,7 +33,7 @@ Next, create an Internet Gateway (IGW), and attach it to the VPC you created. Fi
 
 Then, associate the Route table to your subnet.
 
-### Deploy EC2 Instances
+## Deploy EC2 Instances
 
 To deploy EC2 instances, navigate to the EC2 service. Then, select Launch instance.
 
@@ -85,7 +85,7 @@ For now, create another Elastic IP address and associate it with the web02 insta
 
 ![image](https://user-images.githubusercontent.com/70914096/165889484-a237f220-cfbb-418a-8898-21a30775ce8a.png)
 
-### Create Site-to-Site VPN
+## Create Site-to-Site VPN
 
 To do this, you'll need an EC2 instance running Ubuntu server on AWS, and a CentOS or Ubuntu Server machine on premise. For this, a CentOS machine was used. 
 
