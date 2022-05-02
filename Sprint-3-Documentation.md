@@ -10,7 +10,7 @@ Then, associate this new DHCP options set with your VPC (under Actions).
 
 Now, when the instances` DHCP addresses are renewed, they will obtain the new DNS and domain information, allowing them to access DNS. 
 
-## Add ad02 to the domain. 
+## Add ad02 to the domain
 
 First, we must create AD sites and subnets for both the local and remote locations. Open Active Directory Sites and Services for ad01 (do this on mgmt01). First, create a new site. 
 
