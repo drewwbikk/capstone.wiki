@@ -1,7 +1,5 @@
 ### [[Home]]
 
-### **[[Capstone Topic | Hybrid-Cloud-Solution-for-Small-to-Medium-Businesses]]**
-
 ### [[Documentation]]
 
 # Implementation (CCC-412)
@@ -15,6 +13,7 @@
 # Design (CCC-410)
 
 * [[Topic Ideas | home#capstone-topic-ideas]]
+* **[[Capstone Topic | Hybrid-Cloud-Solution-for-Small-to-Medium-Businesses]]**
 * [[Design Project 1]]
 * [[Design Project 2]]
 * [[References]]
