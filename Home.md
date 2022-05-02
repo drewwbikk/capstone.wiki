@@ -14,7 +14,7 @@ Then, I created a virtual network in Amazon Web Services (AWS) and deployed inst
 
 I then created a site-to-site VPN by deploying an OpenVPN Access Server on AWS, an OpenVPN client on premise, and configuring routing to send traffic between these two gateways. 
 
-After that I was able to fully integrate the virtual AWS network into the Active Directory domain on premise, including having a redundant domain controller hosted on AWS.
+After that I was able to fully integrate the virtual AWS network into the Active Directory domain on premise, including having a redundant domain controller hosted on AWS, and DNS that functions both on AWS and on premise.
 
 Finally, I implemented FSx for Windows File Server in AWS for cloud storage, and I implemented AWS Backup for cloud backups.
 
