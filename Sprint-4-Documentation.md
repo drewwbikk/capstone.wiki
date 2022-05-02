@@ -2,6 +2,8 @@
 
 ## Prerequisites
 
+### Setup managed service account and OU
+
 You will need to set up a service account for FSx to use. In Active Directory Users and Computers, create a new user in the Managed Service Accounts folder. Name is fsx. Now, create a new OU called fsx. Right-click the OU and choose Delegate Control.
 
 Add the fsx user.
