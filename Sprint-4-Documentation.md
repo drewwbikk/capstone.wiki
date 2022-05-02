@@ -92,9 +92,9 @@ https://github.com/drewwbikk/capstone/wiki/Sprint-1-Documentation#mounting-the-f
 
 ![image](https://user-images.githubusercontent.com/70914096/166161773-4bd030f6-cf8a-4fb5-8fd2-48b3b4fdb0f9.png)
 
-# Explore AWS Backup
+# AWS Backup
 
-## On-Demand backup
+## On-demand backup
 
 Open the AWS Backup console, and on the side panel, select Protected resources. Then, Create on-demand backup.
 
@@ -124,7 +124,7 @@ When completed, the backup will look similar to the following:
 
 ![image](https://user-images.githubusercontent.com/70914096/166163769-e818037b-79ae-42b9-affc-247bcee05496.png)
 
-## Scheduled backup
+## Scheduled backups
 
 In the AWS Backup console, select Backup plans from the side-panel. Then, Create Backup plan.
 
