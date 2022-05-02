@@ -8,7 +8,7 @@
 | ------------- | ---------------- | ---------- | -----------  |
 | fw01-andrew   | 10.0.0.2/24      | On Premise | N/A          |
 | ad01-andrew   | 10.0.0.5/24      | On Premise | andrew.local |
-| ad02-andrew   | 192.16.0.218/24  | AWS        | andrew.local |
+| ad02-andrew   | 192.168.0.218/24 | AWS        | andrew.local |
 | mgmt01-andrew | 10.0.0.10/24     | On Premise | andrew.local |
 | vpn01-andrew  | 10.0.0.25/24     | On Premise | N/A          |
 | vpn02-andrew  | 192.168.0.242/24 | AWS        | N/A          |
